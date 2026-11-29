@@ -2,4 +2,4 @@
 # Name: Samhita Savaram (U64493233) 
 # From this Folder:
 ```
-python explore.py
+python3 clean.py
